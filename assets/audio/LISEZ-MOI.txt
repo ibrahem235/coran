@@ -1,0 +1,23 @@
+DOSSIER DES FICHIERS AUDIO
+===========================
+
+Place ici tous tes fichiers MP3 de récitation, nommés exactement ainsi :
+
+001.mp3   -> Sourate 1  (Al-Fatiha)
+002.mp3   -> Sourate 2  (Al-Baqara)
+003.mp3   -> Sourate 3  (Al-Imran)
+...
+114.mp3   -> Sourate 114 (An-Nas)
+
+Règles importantes :
+- Toujours 3 chiffres (001, pas 1).
+- Toujours l'extension .mp3 en minuscules.
+- Un seul fichier par sourate.
+
+Tant qu'un fichier n'est pas ajouté, l'application affichera automatiquement
+"Cette récitation n'est pas encore disponible" pour cette sourate — ce n'est
+pas une erreur, c'est prévu.
+
+Après avoir ajouté ou modifié des fichiers dans ce dossier, redémarre
+l'application avec la commande : flutter run
+(un simple "hot reload" ne suffit pas pour les nouveaux fichiers audio).

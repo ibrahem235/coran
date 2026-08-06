@@ -1,0 +1,14 @@
+<!--
+  FICHIER : ios/Runner/Info.plist
+
+  Ce fichier n'existe pas encore chez toi : il sera créé automatiquement
+  par la commande "flutter create ." (voir INSTRUCTIONS.md).
+
+  Ouvre-le avec un éditeur de texte et ajoute les lignes ci-dessous
+  juste avant la toute dernière balise </dict> du fichier.
+-->
+
+<key>UIBackgroundModes</key>
+<array>
+    <string>audio</string>
+</array>

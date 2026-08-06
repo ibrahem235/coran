@@ -1,0 +1,35 @@
+<!--
+  FICHIER : android/app/src/main/AndroidManifest.xml
+
+  Ce fichier n'existe pas encore chez toi : il sera créé automatiquement
+  par la commande "flutter create ." (voir INSTRUCTIONS.md).
+
+  Une fois qu'il existe, ajoute les lignes ci-dessous à l'intérieur.
+  Ne copie-colle QUE les balises indiquées, aux bons endroits.
+-->
+
+<!-- 1) À ajouter juste AVANT la balise <application ...> -->
+<uses-permission android:name="android.permission.WAKE_LOCK" />
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+
+<!--
+  2) À ajouter À L'INTÉRIEUR de la balise <application ...> ... </application>,
+     juste après la balise <activity> existante (donc avant </application>)
+-->
+<service
+    android:name="com.ryanheise.audioservice.AudioService"
+    android:foregroundServiceType="mediaPlayback"
+    android:exported="true">
+    <intent-filter>
+        <action android:name="android.media.browse.MediaBrowserService" />
+    </intent-filter>
+</service>
+
+<receiver
+    android:name="com.ryanheise.audioservice.MediaButtonReceiver"
+    android:exported="true">
+    <intent-filter>
+        <action android:name="android.intent.action.MEDIA_BUTTON" />
+    </intent-filter>
+</receiver>
